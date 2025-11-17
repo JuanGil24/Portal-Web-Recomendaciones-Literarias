@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recomendaciones Literarias</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+        body {
+            font-family: "Georgia", serif;
+            background-color: #f4efe3;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #c2a878;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid #8b6b43;
+        }
+        header h1 {
+            color: #3b2f2f;
+            font-size: 40px;
+            margin: 0;
+            text-align: center;
+            flex: 1;
+            font-family: 'Great Vibes', cursive;
+        }
+        header img {
+            height: 90px;
+        }
+        nav {
+            background-color: #8b6b43;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            font-size: 18px;
+            text-decoration: none;
+            padding: 0 20px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #c2a878;
+            margin-top: 40px;
+            color: #3b2f2f;
+            border-top: 4px solid #8b6b43;
+        }
+        .book-card { width: 30%; min-width: 260px; max-width: 280px; background: #fff; border-radius: 8px; padding: 12px; box-shadow: 0 0 8px rgba(0,0,0,0.1); display: flex; flex-direction: column; align-items: center; }
+    .book-card img.cover { width:100%; height:360px; object-fit:cover; border-radius:6px; }
+    .book-card h4 { font-size: 18px; margin: 10px 0 6px; text-align:center; }
+    .book-card p { font-size:15px; text-align:center; }
+    .book-row { display:flex; gap:24px; justify-content:center; flex-wrap:wrap; }
+</style>
+</head>
+<body>
+    <header>
+        <h1>Recomendaciones Literarias - Promoviendo el hábito lector</h1>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/023/985/138/small/school-materials-clip-art-cartoon-open-book-free-png.png" alt="Libros">
+    </header>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Calificaciones</a>
+        <a href="#">Sugerencias</a>
+        <a href="#">Regístrate</a>
+    </nav>
+
+    <div class="container">
+        <h2>Bienvenido a nuestro portal</h2>
+        <p>Aquí encontrarás recomendaciones de libros de diferentes géneros, reseñas, calificaciones de lectores y mucho más. ¡Únete y comparte tu pasión por la lectura!</p>
+    </div>
+
+    <div class="features" style="display:flex; gap:40px; justify-content:center; margin-top:20px;">
+        <div style="width:45%;">
+            <h3>¿No sabes qué leer a continuación?</h3>
+            <p>Estás en el lugar correcto. Cuéntanos qué títulos o géneros has disfrutado en el pasado y te daremos recomendaciones sorprendentemente acertadas.</p>
+        </div>
+        <div style="width:45%;">
+            <h3>¿Qué están leyendo tus amigos?</h3>
+            <p>Es muy probable que tus amigos estén hablando de sus libros favoritos (y menos favoritos).</p>
+        </div>
+    </div>
+
+    <div class="book-lists" style="max-width:900px; margin:40px auto; background:#fff; padding:25px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1);">
+        <h2 style="text-align:center; margin-bottom:20px;">Explora nuestras selecciones</h2>
+        <ul style="list-style:none; padding:0; font-size:18px; line-height:1.8;">
+            <li>📚 <a href="#misterio">Los mejores libros de crimen y misterio</a></li>
+            <li>📚 <a href="#juvenil">Los mejores libros para jóvenes adultos</a></li>
+            <li>📚 <a href="#clasicos">Libros que todos deberían leer al menos una vez</a></li>
+            <li>📚 <a href="#romance">Romance contemporáneo</a></li>
+            <li>📚 <a href="#sigloxx">Los mejores libros del Siglo XX</a></li>
+        </ul>
+    </div>
+
+    <footer>
+        &copy; 2025 Recomendaciones Literarias. Todos los derechos reservados.
+    </footer>
+
+<!-- Secciones de vista previa -->
+<section id="misterio" style="max-width:900px; margin:40px auto; padding:20px; background:#fff; border-radius:8px; box-shadow:0 0 8px rgba(0,0,0,0.1);">
+    <h2>Los mejores libros de crimen y misterio</h2>
+    <p>Descubre grandes historias de detectives, investigación y suspense.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:20px;">
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/10521263-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9788490626788-L.jpg" alt="El nombre de la rosa" style="width:100%; border-radius:5px;">
+            <h4>El nombre de la rosa</h4>
+            <p>Umberto Eco – Un asesinato en una abadía medieval revela secretos oscuros.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/8490626788','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/8231856-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9788491050572-L.jpg" alt="Las aventuras de Sherlock Holmes" style="width:100%; border-radius:5px;">
+            <h4>Las aventuras de Sherlock Holmes</h4>
+            <p>Arthur Conan Doyle – El detective más famoso resuelve los casos más brillantes.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/8491050572','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/11153237-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9788490705126-L.jpg" alt="La chica del tren" style="width:100%; border-radius:5px;">
+            <h4>La chica del tren</h4>
+            <p>Paula Hawkins – Una testigo accidental descubre un crimen perturbador.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/8490705126','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/7222246-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9788496711025-L.jpg" alt="Los hombres que no amaban a las mujeres" style="width:100%; border-radius:5px;">
+            <h4>Los hombres que no amaban a las mujeres</h4>
+            <p>Stieg Larsson – Un periodista y una hacker investigan una desaparición de décadas.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/8496711025','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/240726-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9788491050572-L.jpg" alt="Asesinato en el Orient Express" style="width:100%; border-radius:5px;">
+            <h4>Asesinato en el Orient Express</h4>
+            <p>Agatha Christie – Hercule Poirot debe resolver un crimen en un tren detenido por la nieve.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/8491050572','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/10546207-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9788498389968-L.jpg" alt="Perdida" style="width:100%; border-radius:5px;">
+            <h4>Perdida</h4>
+            <p>Gillian Flynn – Una desaparición revela secretos oscuros entre esposos.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/8498389968','_blank')">Comprar</button>
+        </div>
+    </div>
+</section>
+
+<section id="juvenil" style="max-width:900px; margin:40px auto; padding:20px; background:#fff; border-radius:8px; box-shadow:0 0 8px rgba(0,0,0,0.1);">
+    <h2>Los mejores libros para jóvenes adultos</h2>
+    <p>Historias emocionantes dirigidas a lectores jóvenes y soñadores.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:20px;">
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/9251922-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780142424179-L.jpg" alt="Bajo la misma estrella" style="width:100%; border-radius:5px;">
+            <h4>Bajo la misma estrella</h4>
+            <p>John Green – Una historia de amor entre dos adolescentes con vidas frágiles.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/014242417X','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/8101356-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780439023528-L.jpg" alt="Los juegos del hambre" style="width:100%; border-radius:5px;">
+            <h4>Los juegos del hambre</h4>
+            <p>Suzanne Collins – Katniss Everdeen se enfrenta a un brutal torneo televisado.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0439023521','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/8226191-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780141325408-L.jpg" alt="Percy Jackson y el ladrón del rayo" style="width:100%; border-radius:5px;">
+            <h4>Percy Jackson y el ladrón del rayo</h4>
+            <p>Rick Riordan – Un chico descubre que es hijo de un dios griego.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0141325406','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/10305176-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780062024039-L.jpg" alt="Divergente" style="width:100%; border-radius:5px;">
+            <h4>Divergente</h4>
+            <p>Veronica Roth – En una sociedad dividida por facciones, una joven desafía el sistema.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0062024035','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/11153243-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780545069670-L.jpg" alt="Harry Potter y la piedra filosofal" style="width:100%; border-radius:5px;">
+            <h4>Harry Potter y la piedra filosofal</h4>
+            <p>J.K. Rowling – El inicio de la aventura del joven mago más famoso del mundo.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0545069675','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/10909243-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780375869020-L.jpg" alt="La lección de August" style="width:100%; border-radius:5px;">
+            <h4>La lección de August</h4>
+            <p>R.J. Palacio – Un niño con diferencias faciales enfrenta su primer año escolar.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0375869026','_blank')">Comprar</button>
+        </div>
+    </div>
+</section>
+
+<section id="clasicos" style="max-width:900px; margin:40px auto; padding:20px; background:#fff; border-radius:8px; box-shadow:0 0 8px rgba(0,0,0,0.1);">
+    <h2>Libros que todos deberían leer al menos una vez</h2>
+    <p>Obras esenciales que han marcado la historia de la literatura.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:20px;">
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/10523308-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg" alt="1984" style="width:100%; border-radius:5px;">
+            <h4>1984</h4>
+            <p>George Orwell – Una distopía sobre vigilancia, control y pérdida de libertad.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0451524934','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/11153279-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780156012195-L.jpg" alt="El principito" style="width:100%; border-radius:5px;">
+            <h4>El principito</h4>
+            <p>Antoine de Saint-Exupéry – Una fábula poética sobre la vida y la esencia humana.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0156012197','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/10521225-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9781503290563-L.jpg" alt="Orgullo y prejuicio" style="width:100%; border-radius:5px;">
+            <h4>Orgullo y prejuicio</h4>
+            <p>Jane Austen – Una crítica brillante a la sociedad y las relaciones humanas.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/1503290565','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/8231996-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg" alt="Matar a un ruiseñor" style="width:100%; border-radius:5px;">
+            <h4>Matar a un ruiseñor</h4>
+            <p>Harper Lee – Una niña presencia el racismo y la injusticia en su comunidad.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0061120081','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/10521683-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg" alt="El gran Gatsby" style="width:100%; border-radius:5px;">
+            <h4>El gran Gatsby</h4>
+            <p>F. Scott Fitzgerald – Un retrato de la decadencia y el sueño americano.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0743273567','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/11153504-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780060883287-L.jpg" alt="Cien años de soledad" style="width:100%; border-radius:5px;">
+            <h4>Cien años de soledad</h4>
+            <p>Gabriel García Márquez – La historia mágica de la familia Buendía en Macondo.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0060883286','_blank')">Comprar</button>
+        </div>
+    </div>
+</section>
+
+<section id="romance" style="max-width:900px; margin:40px auto; padding:20px; background:#fff; border-radius:8px; box-shadow:0 0 8px rgba(0,0,0,0.1);">
+    <h2>Romance contemporáneo</h2>
+    <p>Historias modernas que celebran el amor en todas sus formas.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:20px;">
+
+        <div>
+            <img class="cover" 
+                 data-src-primary="https://covers.openlibrary.org/b/id/10655892-L.jpg" 
+                 data-src-fallback="https://covers.openlibrary.org/b/isbn/9788425353845-L.jpg"
+                 alt="Yo antes de ti" style="width:100%; border-radius:5px;">
+            <h4>Yo antes de ti</h4>
+            <p>Jojo Moyes – Una historia de amor inesperado entre dos vidas muy distintas.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/8425353846','_blank')">Comprar</button>
+        </div>
+
+        <div>
+            <img class="cover" 
+                 data-src-primary="https://covers.openlibrary.org/b/id/10546317-L.jpg" 
+                 data-src-fallback="https://covers.openlibrary.org/b/isbn/9780307475442-L.jpg"
+                 alt="El amor en los tiempos del cólera" style="width:100%; border-radius:5px;">
+            <h4>El amor en los tiempos del cólera</h4>
+            <p>Gabriel García Márquez – Un amor que resiste décadas y obstáculos.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0307389731','_blank')">Comprar</button>
+        </div>
+
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/11372262-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780451490802-L.jpg" alt="La ecuación del amor" style="width:100%; border-radius:5px;">
+            <h4>La ecuación del amor</h4>
+            <p>Helen Hoang – Una mujer con autismo contrata a un acompañante para aprender sobre el amor.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0451490800','_blank')">Comprar</button>
+        </div>
+
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/11152488-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9788493651487-L.jpg" alt="El tiempo entre costuras" style="width:100%; border-radius:5px;">
+            <h4>El tiempo entre costuras</h4>
+            <p>María Dueñas – Una modista atrapada en una red de espionaje y pasiones.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/8493651483','_blank')">Comprar</button>
+        </div>
+
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/11153269-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9781442426716-L.jpg" alt="A todos los chicos de los que me enamoré" style="width:100%; border-radius:5px;">
+            <h4>A todos los chicos de los que me enamoré</h4>
+            <p>Jenny Han – Las cartas secretas de Lara Jean salen a la luz.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/1442426713','_blank')">Comprar</button>
+        </div>
+
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/10652762-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9788408103718-L.jpg" alt="Pídeme lo que quieras" style="width:100%; border-radius:5px;">
+            <h4>Pídeme lo que quieras</h4>
+            <p>Megan Maxwell – Romance contemporáneo con un toque erótico y divertido.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/8408103710','_blank')">Comprar</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="sigloxx" style="max-width:900px; margin:40px auto; padding:20px; background:#fff; border-radius:8px; box-shadow:0 0 8px rgba(0,0,0,0.1);">
+    <h2>Los mejores libros del Siglo XX</h2>
+    <p>Un recorrido por las obras más influyentes del siglo pasado.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:20px;">
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/11153504-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780060883287-L.jpg" alt="Cien años de soledad" style="width:100%; border-radius:5px;">
+            <h4>Cien años de soledad</h4>
+            <p>Gabriel García Márquez – La creación del realismo mágico y un clásico universal.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0060883286','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/10523308-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg" alt="1984" style="width:100%; border-radius:5px;">
+            <h4>1984</h4>
+            <p>George Orwell – Un mundo totalitario bajo vigilancia absoluta.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0451524934','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/10906321-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780544003415-L.jpg" alt="El señor de los anillos" style="width:100%; border-radius:5px;">
+            <h4>El señor de los anillos</h4>
+            <p>J.R.R. Tolkien – La saga fantástica más influyente del siglo XX.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0544003411','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/10521683-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg" alt="El gran Gatsby" style="width:100%; border-radius:5px;">
+            <h4>El gran Gatsby</h4>
+            <p>F. Scott Fitzgerald – Una crítica brillante al sueño americano.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0743273567','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/11153279-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780156012195-L.jpg" alt="El principito" style="width:100%; border-radius:5px;">
+            <h4>El principito</h4>
+            <p>Antoine de Saint-Exupéry – Una obra que inspira a niños y adultos por igual.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0156012197','_blank')">Comprar</button>
+        </div>
+        <div>
+            <img class="cover" data-src-primary="https://covers.openlibrary.org/b/id/8231996-L.jpg" data-src-fallback="https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg" alt="Matar a un ruiseñor" style="width:100%; border-radius:5px;">
+            <h4>Matar a un ruiseñor</h4>
+            <p>Harper Lee – Un poderoso retrato del racismo en Estados Unidos.</p>
+            <button onclick="window.open('https://www.amazon.com/dp/0061120081','_blank')">Comprar</button>
+        </div>
+    </div>
+</section>
+
+<!-- Script global para cargar portadas con fallback y placeholder -->
+<script>
+  (function(){
+    const placeholder = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="440" viewBox="0 0 300 440">' +
+      '<rect width="100%" height="100%" fill="#f4efe3"/>' +
+      '<g fill="#c2a878">' +
+      '<rect x="30" y="40" width="240" height="360" rx="6"/>' +
+      '</g>' +
+      '<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#8b6b43">Portada no disponible</text>' +
+      '</svg>'
+    );
+
+    document.querySelectorAll('.cover').forEach(img => {
+      const primary = img.getAttribute('data-src-primary');
+      const fallback = img.getAttribute('data-src-fallback');
+
+      const trySet = (url, fallbackUrl) => {
+        img.onerror = function() {
+          img.onerror = null;
+          if (fallbackUrl && img.src !== fallbackUrl) {
+            img.src = fallbackUrl;
+          } else {
+            img.src = placeholder;
+          }
+        };
+        img.src = url;
+      };
+
+      if (primary) {
+        trySet(primary, fallback);
+      } else if (fallback) {
+        trySet(fallback, null);
+      } else {
+        img.src = placeholder;
+      }
+    });
+  })();
+</script>
+
+<!-- Script adicional: buscar portadas correctas vía Google Books (ediciones en español) -->
+<script>
+  (function(){
+    // Intenta obtener la portada real en español desde Google Books por título+autor
+    async function fetchCover(title, author) {
+      try {
+        const q = `intitle:${encodeURIComponent(title)}+inauthor:${encodeURIComponent(author)}`;
+        const url = `https://www.googleapis.com/books/v1/volumes?q=${q}&langRestrict=es&maxResults=1`;
+        const res = await fetch(url);
+        if (!res.ok) return null;
+        const data = await res.json();
+        if (!data.items || !data.items.length) return null;
+        const info = data.items[0].volumeInfo;
+        if (info.imageLinks && (info.imageLinks.thumbnail || info.imageLinks.smallThumbnail)){
+          // usar la imagen si existe (asegurar https)
+          return (info.imageLinks.thumbnail||info.imageLinks.smallThumbnail).replace('http://','https://');
+        }
+        return null;
+      } catch(e){
+        return null;
+      }
+    }
+
+    async function enrichCovers(){
+      const cardContainers = document.querySelectorAll('section .cover');
+      for (const img of cardContainers){
+        const parent = img.parentElement;
+        const titleEl = parent.querySelector('h4');
+        const pEl = parent.querySelector('p');
+        if (!titleEl || !pEl) continue;
+        const title = titleEl.innerText.trim();
+        // p format: "Autor – sinopsis"
+        const pText = pEl.innerText || '';
+        const parts = pText.split('–');
+        const author = parts[0] ? parts[0].trim() : '';
+
+        if (!title || !author) continue;
+        const cover = await fetchCover(title, author);
+        if (cover){
+          // sustituir solo si la URL encontrada parece válida
+          img.src = cover;
+        }
+        // si no se encuentra, se deja el comportamiento anterior (primary/fallback/placeholder)
+      }
+    }
+
+    // Ejecutar tras breve retraso para no competir con el script de fallbacks
+    setTimeout(enrichCovers, 800);
+  })();
+</script>
+</body>
+</html>
+</html>
+
+
